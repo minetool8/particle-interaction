@@ -1,0 +1,16 @@
+{
+	"key.categories.ripple": "Ripple",
+	"key.ripple.open_config": "Open Ripple Config",
+	"screen.ripple.config.title": "Ripple Settings",
+	"screen.ripple.config.subtitle": "Tune how strongly nearby movement displaces supported particles.",
+	"screen.ripple.config.hint": "Open this screen in-game with B (configurable).",
+	"screen.ripple.config.radius": "Displacement radius: %s blocks",
+	"screen.ripple.config.strength": "Push strength: %s",
+	"screen.ripple.config.reset": "Reset",
+	"screen.ripple.config.enabled": "Enabled",
+	"screen.ripple.config.disabled": "Disabled",
+	"screen.ripple.config.block_breaking": "Block breaking: %s",
+	"screen.ripple.config.crit_particles": "Crit particles: %s",
+	"screen.ripple.config.on": "ON",
+	"screen.ripple.config.off": "OFF"
+}
