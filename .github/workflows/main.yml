@@ -5,7 +5,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o ripple-neoforge.zip
+      - run: |
+          ls -R
+          z=$(find . -name '*.zip' | head -n1)
+          if [ -n "$z" ]; then unzip -o "$z"; fi
+          test -f build.gradle
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 21 }
       - uses: gradle/actions/setup-gradle@v4
